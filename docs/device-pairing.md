@@ -119,7 +119,7 @@ concurrent exchanges and 60 exchange attempts per minute globally. A failed
 persistent write does not consume the grant or issue a usable credential.
 
 Normal remote operations use the existing typed
-[protocol](../engine/src/protocol.ts), not a second session implementation:
+[protocol](https://github.com/hiroshi-os/Hiroshi/blob/main/engine/src/protocol.ts), not a second session implementation:
 
 | Action | HTTP endpoint |
 | --- | --- |
